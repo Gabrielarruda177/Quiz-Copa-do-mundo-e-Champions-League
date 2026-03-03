@@ -1,0 +1,71 @@
+body{
+margin: 0;
+padding: 0;
+font-family: 'Montserrat', sans-serif;
+background: url('../img/fundo\ quiz.webp') no-repeat center center fixed;
+background-size: cover;
+display: flex;
+align-items: center;
+justify-content: center;
+height: 100vh;
+}
+
+.card {
+background-color: rgba(0, 0, 0, 0.7);
+padding: 40px;
+border-radius: 20px;
+text-align: center;
+color: white;
+max-width: 600px;
+width: 100%;
+}
+
+.opcoes {
+display: flex;
+justify-content: space-around;
+margin: 30px 0;
+}
+
+.option {
+display: flex;
+flex-direction: column;
+align-items: center;
+cursor: pointer;
+transition: transform 0.2s;
+}
+
+.option input {
+display: none;
+}
+
+.option img {
+width: 100px;
+height: auto;
+border-radius: 10px;
+border: 3px solid transparent;
+}
+
+.option input:checked + img {
+border-color: rgba(88, 69, 67, 0);
+transform: scale(2.00);
+}
+
+.option span {
+margin-top: 10px;
+color: #fff;
+}
+
+.btn {
+background-color: #ffc107;
+color: black;
+padding: 10px 20px;
+font-weight: bold;
+border: none;
+border-radius: 10px;
+cursor: pointer;
+transition: background 0.3s ease;
+}
+
+.btn:hover {
+background-color: #e0a800;
+}

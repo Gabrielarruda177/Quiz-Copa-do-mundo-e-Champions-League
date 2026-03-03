@@ -1,0 +1,57 @@
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.bloco-resposta {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.bloco-resposta.erro {
+    background-color: #ffe6e6;
+}
+
+.erro {
+    color: #d32f2f;
+    font-weight: bold;
+}
+
+.correta {
+    color: #388e3c;
+}
+
+.linha {
+    border: none;
+    height: 1px;
+    background-color: #ccc;
+    margin-top: 10px;
+}
+
+.botoes {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.botao {
+    padding: 10px 20px;
+    background-color: #4caf50;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 0 10px;
+}
+
+.voltar {
+    background-color: #2196f3;
+}
